@@ -28,4 +28,4 @@ ASP.NET Core and Angular, and preparing them for the job market.
 
 ### 🤝 Connect
 
-[![LinkedIn](linkedin.com/in/raghad-al-quran)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raghad_Al--Quran-0A66C2)](https://www.linkedin.com/in/raghad-al-quran/)
